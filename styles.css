@@ -1034,6 +1034,12 @@ textarea {
 		height: 200px;
 	}
 
+	/* Department List stack in one row*/
+	.dept-list li {
+        flex-direction: column;
+        gap: 2px;
+    }
+	
 	/* Contact phone grid */
 	.contact-phone-grid {
 		grid-template-columns: 1fr;
