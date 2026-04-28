@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Access Macon County online services: submit requests and find answers to common questions.">
+  <title>Services | Macon County, NC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html"><img src="images/mock-macon-county-north-carolina.png" alt="Macon County Official Seal" width="54" height="54"></a>
+      <div>
+        <strong>County of Macon</strong>
+        <span>North Carolina &mdash; Est. 1828</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav" aria-label="Main navigation">
+    <input type="checkbox" id="nav-check" aria-hidden="true">
+    <div class="nav-btn">
+      <label for="nav-check" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+    <div class="nav-links">
+
+      <a href="index.html">Home</a>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-about" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="about.html">About</a>
+          <label for="drop-about" class="drop-arrow" aria-label="Expand About menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="about.html">History</a>
+          <a href="about.html">Leadership</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-dept" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="departments.html">Departments</a>
+          <label for="drop-dept" class="drop-arrow" aria-label="Expand Departments menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="departments.html">Planning</a>
+          <a href="departments.html">Tax Information</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-serv" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="services.html" class="active">Services</a>
+          <label for="drop-serv" class="drop-arrow" aria-label="Expand Services menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="services.html">Service Requests</a>
+          <a href="services.html">FAQ</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-news" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="news.html">News &amp; Events</a>
+          <label for="drop-news" class="drop-arrow" aria-label="Expand News and Events menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="news.html">News</a>
+          <a href="news.html">Events</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-comm" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="community.html">Community</a>
+          <label for="drop-comm" class="drop-arrow" aria-label="Expand Community menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="community.html">Locations</a>
+          <a href="community.html">Parks &amp; Recreation</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-biz" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="business.html">Business</a>
+          <label for="drop-biz" class="drop-arrow" aria-label="Expand Business menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="business.html">Economic Opportunities</a>
+          <a href="business.html">Apply for a License</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-cont" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="contact.html">Contact</a>
+          <label for="drop-cont" class="drop-arrow" aria-label="Expand Contact menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="contact.html">Contact Form</a>
+          <a href="contact.html">Find Us / Our Information</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+    <div class="page-banner" role="img" aria-label="Faux County services building North of Nowhere Main Street.">
+    <img src="images/banner-services.jpg" alt="" width="1100" height="200">
+    <div class="page-banner-text">
+      <h1>Online Services</h1>
+      <p><a href="index.html">Home</a> &rsaquo; Services</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <div class="content-wrap">
+      <div class="page-layout">
+        <div class="page-main">
+          <h2>Service Requests</h2>
+          <p>Welcome to our online request form. Use this form to send a request or question to any Macon County department. Fields marked with a <span class="req-star">*</span> are required. </p>
+          <form action="#" method="post" novalidate class="serv-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name <span class="req-star">*</span></label>
+                <input type="text" id="fname" name="fname" autocomplete="given-name" required>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name <span class="req-star">*</span></label>
+                <input type="text" id="lname" name="lname" autocomplete="family-name" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address <span class="req-star">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="dept">Department <span class="req-star">*</span></label>
+              <select id="dept" name="dept" required>
+                <option value="">-- Select a Department --</option>
+                <option>Tax Administration</option>
+                <option>Planning &amp; Zoning</option>
+                <option>Register of Deeds</option>
+                <option>Health Department</option>
+                <option>Public Works</option>
+                <option>Parks & Recreation</option>
+                <option>Senior Services</option>
+                <option>Animal Shelter</option>
+                <option>Sheriff&rsquo;s Office</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject <span class="req-star">*</span></label>
+              <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message <span class="req-star">*</span></label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn">Submit Request</button>
+          </form>
+
+          <h2 class="faq-heading">Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>How do I pay my property taxes?</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Contact Tax Administration at (555) 555-5557.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I apply for a building or zoning permit?</h3>
+            <p>Contact the Planning &amp; Zoning Department at (555) 555-5557 or use the service request form above. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I get a copy of a birth or death certificate?</h3>
+            <p>Contact the Register of Deeds at (555) 555-5562. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What are the county office hours?</h3>
+            <p>Most county offices are open Monday through Friday, 8:00 am to 5:00 pm. Call (555) 555-5555 to confirm or to set up an appointment.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Where do I get a business license?</h3>
+            <p>Business licenses are issued ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Visit the Business page for details or call (555) 555-5566.</p>
+          </div>
+        </div>
+
+        <aside class="page-sidebar">
+          <div class="sidebar-box">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About the County</a></li>
+              <li><a href="departments.html">Departments</a></li>
+              <li><a href="services.html">Online Services</a></li>
+              <li><a href="news.html">News &amp; Events</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="business.html">Business</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h3>Office Hours</h3>
+            <p>Monday &ndash; Friday<br><strong>8:00 am &ndash; 5:00 pm</strong><br>Closed on all state holidays.</p>
+          </div>
+          <div class="sidebar-box">
+            <h3>Main Number</h3>
+            <p>(555) 555-5555</p>
+          </div>
+          <div class="sidebar-box">
+            <h3>Emergency</h3>
+            <p><strong>Call 911</strong><br>Sheriff non-emergency:<br>(555) 555-5556</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-seal">
+          <img src="images/mock-macon-county-north-carolina.png" alt="Macon County Seal" width="54" height="54">
+          <div>
+            <strong>County of Macon</strong>
+            <span>North Carolina &mdash; Est. 1828</span>
+          </div>
+        </div>
+        <div class="footer-contact">
+          555 Nowhere Main Street, Franklin, NC 55555<br>
+          Phone: (555) 555-5555
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

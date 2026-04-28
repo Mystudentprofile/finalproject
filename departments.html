@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Directory of all Macon County departments including Planning, Tax, Health and Sheriff.">
+  <title>Departments | Macon County, NC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html"><img src="images/mock-macon-county-north-carolina.png" alt="Macon County Official Seal" width="54" height="54"></a>
+      <div>
+        <strong>County of Macon</strong>
+        <span>North Carolina &mdash; Est. 1828</span>
+      </div>
+    </div>
+  </header>
+  
+  <nav class="nav" aria-label="Main navigation">
+    <input type="checkbox" id="nav-check" aria-hidden="true">
+    <div class="nav-btn">
+      <label for="nav-check" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+    <div class="nav-links">
+
+      <a href="index.html">Home</a>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-about" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="about.html">About</a>
+          <label for="drop-about" class="drop-arrow" aria-label="Expand About menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="about.html">History</a>
+          <a href="about.html">Leadership</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-dept" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="departments.html" class="active">Departments</a>
+          <label for="drop-dept" class="drop-arrow" aria-label="Expand Departments menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="departments.html">Planning</a>
+          <a href="departments.html">Tax Information</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-serv" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="services.html">Services</a>
+          <label for="drop-serv" class="drop-arrow" aria-label="Expand Services menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="services.html">Service Requests</a>
+          <a href="services.html">FAQ</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-news" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="news.html">News &amp; Events</a>
+          <label for="drop-news" class="drop-arrow" aria-label="Expand News and Events menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="news.html">News</a>
+          <a href="news.html">Events</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-comm" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="community.html">Community</a>
+          <label for="drop-comm" class="drop-arrow" aria-label="Expand Community menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="community.html">Locations</a>
+          <a href="community.html">Parks &amp; Recreation</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-biz" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="business.html">Business</a>
+          <label for="drop-biz" class="drop-arrow" aria-label="Expand Business menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="business.html">Economic Opportunities</a>
+          <a href="business.html">Apply for a License</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <input type="checkbox" id="drop-cont" class="drop-toggle" aria-hidden="true">
+        <div class="drop-header">
+          <a href="contact.html">Contact</a>
+          <label for="drop-cont" class="drop-arrow" aria-label="Expand Contact menu">&#9660;</label>
+        </div>
+        <div class="dropdown-menu">
+          <a href="contact.html">Contact Form</a>
+          <a href="contact.html">Find Us / Our Information</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  
+  <div class="page-banner" role="img" aria-label="Faux Macon County government offices">
+    <img src="images/banner-departments.jpg" alt="" width="1100" height="200">
+    <div class="page-banner-text">
+      <h1>Departments</h1>
+      <p><a href="index.html">Home</a> &rsaquo; Departments</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <div class="content-wrap">
+      <div class="page-layout">
+        <div class="page-main">
+          <h2>Department Directory</h2>
+          <p>All county departments are located at 555 Nowhere Main Street, Franklin, NC 55555 unless otherwise noted. Main switchboard: (555) 555-5555.</p>
+          <ul class="dept-list">
+            <li><strong>Tax Administration</strong><span>(555) 555-5557</span></li>
+            <li><strong>Planning &amp; Zoning</strong><span>(555) 555-5558</span></li>
+            <li><strong>Register of Deeds</strong><span>(555) 555-5562</span></li>
+            <li><strong>Health Department</strong><span>(555) 555-5560</span></li>
+            <li><strong>Public Works</strong><span>(555) 555-5561</span></li>
+            <li><strong>Parks &amp; Recreation</strong><span>(555) 555-5563</span></li>
+            <li><strong>Senior Services</strong><span>(555) 555-5564</span></li>
+            <li><strong>Animal Shelter</strong><span>(555) 555-5565</span></li>
+            <li><strong>Sheriff&rsquo;s Office</strong><span>(555) 555-5556</span></li>
+          </ul>
+
+          <h2>Planning &amp; Zoning</h2>
+          <img src="images/department-interior.jpg" alt="Faux Macon County government offices" width="680" height="300" loading="lazy" class="content-img">
+          <p>The Planning &amp; Zoning Department manages lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Contact us at (555) 555-5558.</p>
+
+          <h2>Tax Information</h2>
+          <p>The Tax Administration Office is responsible for duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Contact us at (555) 555-5557.</p>
+        </div>
+
+        <aside class="page-sidebar">
+          <div class="sidebar-box">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About the County</a></li>
+              <li><a href="departments.html">Departments</a></li>
+              <li><a href="services.html">Online Services</a></li>
+              <li><a href="news.html">News &amp; Events</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="business.html">Business</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h3>Office Hours</h3>
+            <p>Monday &ndash; Friday<br><strong>8:00 am &ndash; 5:00 pm</strong><br>Closed on all state holidays.</p>
+          </div>
+          <div class="sidebar-box">
+            <h3>Main Number</h3>
+            <p>(555) 555-5555</p>
+          </div>
+          <div class="sidebar-box">
+            <h3>Emergency</h3>
+            <p><strong>Call 911</strong><br>Sheriff non-emergency:<br>(555) 555-5556</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-seal">
+          <img src="images/mock-macon-county-north-carolina.png" alt="Macon County Seal" width="54" height="54">
+          <div>
+            <strong>County of Macon</strong>
+        <span>North Carolina &mdash; Est. 1828</span>
+          </div>
+        </div>
+        <div class="footer-contact">
+          555 Nowhere Main Street, Franklin, NC 55555<br>
+          Phone: (555) 555-5555
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
